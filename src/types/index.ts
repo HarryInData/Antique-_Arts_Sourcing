@@ -126,6 +126,7 @@ export interface ContactInfo {
   phone: string;
   phoneFormatted: string;
   email: string;
+  salesEmail: string;
   address: string;
 }
 

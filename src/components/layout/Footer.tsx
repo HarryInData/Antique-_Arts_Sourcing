@@ -84,6 +84,13 @@ export const Footer: FC = () => {
                 {siteConfig.contact.email}
               </a>
               <a
+                href={`mailto:${siteConfig.contact.salesEmail}`}
+                onClick={() => trackEmailClick({ location: "footer" })}
+                className="hover:text-white transition-colors duration-300"
+              >
+                {siteConfig.contact.salesEmail}
+              </a>
+              <a
                 href={`https://wa.me/${siteConfig.contact.phoneFormatted}`}
                 target="_blank"
                 rel="noopener noreferrer"

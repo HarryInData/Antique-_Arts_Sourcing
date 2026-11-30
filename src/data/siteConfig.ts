@@ -12,6 +12,7 @@ export const siteConfig: SiteConfig = {
     phone: "+91 75037 95101",
     phoneFormatted: "917503795101",
     email: "info@antiqueartssourcing.com",
+    salesEmail: "sales@antiqueartssourcing.com",
     address:
       "Dholpura road Pradeep Nagar, Firozabad-283203, U.P, India",
   },

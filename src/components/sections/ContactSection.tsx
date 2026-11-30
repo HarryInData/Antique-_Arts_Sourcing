@@ -228,6 +228,16 @@ export const ContactSection: FC = () => {
                   <span className="w-1.5 h-1.5 rounded-full bg-[#9A7B50] mt-2 flex-shrink-0" />
                   <span>{siteConfig.contact.email}</span>
                 </div>
+                <div className="flex items-start gap-3">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#9A7B50] mt-2 flex-shrink-0" />
+                  <a
+                    href={`mailto:${siteConfig.contact.salesEmail}`}
+                    onClick={() => trackEmailClick({ location: "contact_page" })}
+                    className="break-all hover:text-[#181816] transition-colors duration-300"
+                  >
+                    {siteConfig.contact.salesEmail}
+                  </a>
+                </div>
               </div>
             </div>
 
